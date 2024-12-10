@@ -36,3 +36,7 @@ I anticipate that the data used during EDS 240 may change over time. Links to pa
 ### Week 4
 - **Lecture 4.1: [Jobs data from TidyTuesday 2019-03-05](https://github.com/rfordatascience/tidytuesday/tree/master/data/2019/2019-03-05)** (import using `{tidytuesdayR}`)
 - **CONT FROM WEEK 2; Discussion: [US Drought Monitor data from TidyTuesday 2021-07-20](https://github.com/rfordatascience/tidytuesday/blob/master/data/2021/2021-07-20/readme.md)** (import using `{tidytuesdayR}`)
+
+---
+
+[Data](https://www.dropbox.com/scl/fo/qu6jtc8ivx2x5zzbtxxsc/AJGoLlLDofqUg0K3dsekSow?rlkey=iia9ykrwbch49he5hgkr62wlg&e=1&dl=0) from Chris Jerde (used in ESM 206)
