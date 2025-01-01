@@ -1,0 +1,1 @@
+- [STA 313: Advanced Data Visualization](https://vizdata.org/), by [Dr. Mine Çetinkaya-Rundel](http://mine-cr.com/)
