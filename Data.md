@@ -33,6 +33,10 @@
 - HW #1: **UFO Sightings Redux** (TidyTuesday data, see [2023-06-20](https://github.com/rfordatascience/tidytuesday/blob/main/data/2023/2023-06-20))
 - HW #2: **FEMA National Risk Index** ([All Counties - County-level detail (Table)](https://hazards.fema.gov/nri/Content/StaticDocuments/DataDownload//NRI_Table_Counties/NRI_Table_Counties.zip), 2023 Release; also find a saved version in the [KEY-HW2-FEMA-NRI](https://github.com/EDS-240-Data-Viz/KEY-HW2-FEMA-NRI/tree/main/data/NRI_Table_Counties) repository) & **US Census Bureau's American Community Survey** (access using `tidycensus::get_acs()`; also find a saved version in the [KEY-HW2-FEMA-NRI](https://github.com/EDS-240-Data-Viz/KEY-HW2-FEMA-NRI/blob/main/data/ACS-1yr-2023-county-race-ethnicity.csv) repository)
 
+## Past data sets used in EDS 240:
+
+- HW #2 (2024): [SBC LTER: Reef: Abundance, size and fishing effort for California Spiny Lobster (Panulirus interruptus), ongoing since 2012](https://portal.edirepository.org/nis/mapbrowse?scope=knb-lter-sbc&identifier=77) (copy available on [Google Drive](https://drive.google.com/file/d/1klCYrce6dJ4Mt4tyGprix_uj4eXBaip6/view?usp=sharing))
+
 ## Misc.
 
 I haven't explore these [data](https://www.dropbox.com/scl/fo/qu6jtc8ivx2x5zzbtxxsc/AJGoLlLDofqUg0K3dsekSow?rlkey=iia9ykrwbch49he5hgkr62wlg&e=1&dl=0) from Chris Jerde (used in ESM 206), but may be helpful for future use / course iterations! 
