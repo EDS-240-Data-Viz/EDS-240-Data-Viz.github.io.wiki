@@ -7,6 +7,7 @@
 - [Data Visualization](https://viz-learn.mds.ubc.ca/) at UBC
 - [CSE442 Data Visualization](https://courses.cs.washington.edu/courses/cse442/21au/), Jeffrey Heer at UW
 - [UBC's Master of Data Science publicly available course materials](https://github.com/UBC-MDS/public?tab=readme-ov-file)
+- [Best Practices for Data Visualization](https://royal-statistical-society.github.io/datavisguide/), Krause, Andreas, Nicola Rennie, and Brian Tarran
 
 # Talks
 
